@@ -44,6 +44,8 @@ Client                    Service Portal
 
 
 
+
+
 program flow
 
 1. The customer requests the login page from the customer care portal which acts as the service portal.
