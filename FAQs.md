@@ -26,9 +26,9 @@ When a user clicks a question, the answer grows beneath it, delivering a clear a
 
 The FAQ page features a search box that allows visitors to look for particular information.
 
-## Frontend Sequence Diagram
+## Sequence Diagram
 
-The following sequence diagram illustrates the interaction between the user and the frontend components when querying a question on the FAQ page.
+The following sequence diagram illustrates the interaction between the user and the components when querying a question on the FAQ page.
 
 ![Untitled](https://github.com/tuk-seed/seed-fe-client-web/assets/68754799/b3c8eec3-7136-4728-8273-49faddf5da63)
 
