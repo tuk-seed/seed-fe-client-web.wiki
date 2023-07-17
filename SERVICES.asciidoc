@@ -1,6 +1,6 @@
 SCII/00615/2020       MILKA MUCHIRI
 
-Client                 Service Portal
+Client                    Service Portal
 
   |                             |
   |     Request Login Page      |
@@ -39,6 +39,8 @@ Client                 Service Portal
   |      Render Logout Page     |
   | <---------------------------|
   |                             |
+
+
 
 
 
