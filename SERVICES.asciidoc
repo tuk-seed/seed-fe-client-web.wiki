@@ -1,43 +1,46 @@
 SCII/00615/2020       MILKA MUCHIRI
 
-customer                    customer care Portal
+ Client                    Service Portal
+
   |                             |
-  |    1: Request Login Page      |
+  |     Request Login Page      |
   |---------------------------> |
   |                             |
-  |   2:  Render Login Page       |
+  |     Render Login Page       |
   | <---------------------------|
   |                             |
-  |     3: Submit Credentials     |
+  |      Submit Credentials     |
   |---------------------------> |
   |                             |
   |   Verify Credentials        |
   |---------------------------> |
   |                             |
-  |   4: Authentication Result    |
+  |    Authentication Result    |
   | <---------------------------|
   |                             |
-  |   5: Render Dashboard Page     |
+  |   Render Dashboard Page     |
   | <---------------------------|
   |                             |
-  |    6:   Interact with Portal   |
+  |      Interact with Portal   |
   |---------------------------> |
   |                             |
   |      Perform Actions        |
   |---------------------------> |
   |                             |
-  |   7: Process Action Requests  |
+  |    Process Action Requests  |
   |---------------------------> |
   |                             |
   |    Return Action Results    |
   | <---------------------------|
   |                             |
-  |     8: Log Out                |
+  |      Log Out                |
   |---------------------------> |
   |                             |
   |      Render Logout Page     |
   | <---------------------------|
   |                             |
+
+
 
 program flow
 
