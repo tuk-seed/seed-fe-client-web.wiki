@@ -1,4 +1,8 @@
-**About Us Page Documentation by SCII/00822/2019 Hadija_S_Mahmoud**
+Reg No:SCII 00822 2019 
+Name:Hadija Suleiman Mahmoud
+Email: hadijasuleiman@students.tukenya.ac.ke
+
+**About Us Page Documentation by Hadija_S_Mahmoud**
 ---
 
 **Program Flow:**
