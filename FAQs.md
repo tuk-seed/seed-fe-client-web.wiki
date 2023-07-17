@@ -1,3 +1,5 @@
+# Margaret Maina  SCII/00621/2020   wairigumaina2016@gmail.com 
+
 # FAQ Page Documentation
 
 The FAQ (Frequently Asked inquiries) page is a great resource for users searching for answers to common inquiries about our products, services, and organization. The FAQ page and its features are described in this article.
