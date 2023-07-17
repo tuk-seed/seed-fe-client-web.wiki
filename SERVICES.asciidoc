@@ -1,7 +1,6 @@
 SCII/00615/2020       MILKA MUCHIRI
 
 customer                    customer care Portal
-
   |                             |
   |    1: Request Login Page      |
   |---------------------------> |
