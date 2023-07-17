@@ -1,6 +1,6 @@
 SCII/00615/2020       MILKA MUCHIRI
 
-Customer                    Service Portal
+Client                 Service Portal
 
   |                             |
   |     Request Login Page      |
