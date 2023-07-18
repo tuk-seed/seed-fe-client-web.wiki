@@ -1,5 +1,7 @@
 Name: Evans Omondi Odundo REG: SCII/01012/2020 Email: evansodundo46@gmail.com
 
+FORGOT PASSWORD PAGE DOCUMENTATION
+
 DESCRIPTION
 
 This documentation provides an overview and explanation of the "Forgot Password" page. The page allows users to reset their password  when they forget their password by simply entering their email to receive a reset code which is used to verify before updating password.
