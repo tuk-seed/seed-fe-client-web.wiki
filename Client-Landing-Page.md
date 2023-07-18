@@ -14,7 +14,7 @@ Client log in landing page module is designed to enable clients fill out a lead 
 3. Sign Up button: this directs clients to a sign up page.
 4. FAQs button: this directs clients to FAQs page to get answers relating the website.
 5. About Us button: this directs to the description of the company and their contacts.
-6: location link and more information button.
+6: Services button: this directs to the services provided included location link.
 
 # Sequence diagram
 ![image](https://github.com/tuk-seed/seed-fe-client-web/assets/105270705/9b63a423-1ebd-499d-be79-05e80dcf8ed1)
