@@ -1,4 +1,7 @@
 # Client Landing Page documentation
+Name: Naomi Jepngetich
+Reg.No: SCII/00830/2019
+E-mail: soinaomi18@gmail.com
 
 # Brief description
 A landing page is web page on a site that is designed to convert clients into leads. In simpler terms, it is designed to persuade clients to perform a specific action i.e. having to log in or sign up to a certain website.
@@ -14,6 +17,6 @@ Client log in landing page module is designed to enable clients fill out a lead 
 6: location link and more information button.
 
 # Sequence diagram
-
+![image](https://github.com/tuk-seed/seed-fe-client-web/assets/105270705/9b63a423-1ebd-499d-be79-05e80dcf8ed1)
 
 
