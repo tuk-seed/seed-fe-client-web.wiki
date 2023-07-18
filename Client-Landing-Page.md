@@ -1,5 +1,5 @@
 # Client Landing Page documentation
-Name: Naomi Jepngetich
+Name: Naomi Jepng'etich
 Reg.No: SCII/00830/2019
 E-mail: soinaomi18@gmail.com
 
