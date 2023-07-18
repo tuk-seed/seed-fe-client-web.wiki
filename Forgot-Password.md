@@ -32,5 +32,3 @@ This documentation provides an overview and explanation of the "Forgot Password"
 
 SEQUENCE DIAGRAM
 ![WhatsApp Image 2023-07-18 at 16 20 41](https://github.com/tuk-seed/seed-fe-client-web/assets/139465352/94102a1e-bb24-433d-b955-5a5df0f7e0d4)
-![WhatsApp Image 2023-07-18 at 16 20 41](https://github.com/tuk-seed/seed-fe-client-web/assets/139465352/559884f5-b165-49ef-9be1-3df529f5d0fe)
-![SEQUENCE DIAGRAM ]("C:\Users\user\Downloads\WhatsApp Image 2023-07-18 at 16.20.41.jpeg")
