@@ -1,10 +1,10 @@
 Name: Evans Omondi Odundo REG: SCII/01012/2020 Email: evansodundo46@gmail.com
 
-DESCRIPTION
+**#  ### **DESCRIPTION****
 
 This documentation provides an overview and explanation of the "Forgot Password" page. The page allows users to reset their password  when they forget their password by simply entering their email to receive a reset code which is used to verify before updating password.
 
-FEATURES
+**# **# ### FEATURES****
 
 1.Email Validation: The page validates the entered email address to ensure it is in the correct format before proceeding with the password reset process. This helps prevent errors and ensures that the user provides a valid email address.
 2.Step-by-Step Process: The page guides the user through a step-by-step process. Initially, the user is prompted to enter their email address. Once the email is validated, they are then prompted to enter the verification code and set a new password. This step-by-step approach provides clarity and ensures a smooth user experience
