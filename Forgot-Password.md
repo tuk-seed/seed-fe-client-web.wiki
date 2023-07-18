@@ -1,10 +1,10 @@
 Name: Evans Omondi Odundo REG: SCII/01012/2020 Email: evansodundo46@gmail.com
 
-**#  ### **DESCRIPTION****
+DESCRIPTION
 
 This documentation provides an overview and explanation of the "Forgot Password" page. The page allows users to reset their password  when they forget their password by simply entering their email to receive a reset code which is used to verify before updating password.
 
-**# **# ### FEATURES****
+ FEATURES
 
 1.Email Validation: The page validates the entered email address to ensure it is in the correct format before proceeding with the password reset process. This helps prevent errors and ensures that the user provides a valid email address.
 2.Step-by-Step Process: The page guides the user through a step-by-step process. Initially, the user is prompted to enter their email address. Once the email is validated, they are then prompted to enter the verification code and set a new password. This step-by-step approach provides clarity and ensures a smooth user experience
@@ -15,7 +15,7 @@ This documentation provides an overview and explanation of the "Forgot Password"
 
 
 
-PROGRAM FLOW
+ PROGRAM FLOW
 
 1. The user opens the "Forgot Password" page.
 2. The page is loaded, displaying an email input field and a "Send Code" button.
@@ -31,5 +31,6 @@ PROGRAM FLOW
 12. If the user clicks the "LOGIN" link, they are redirected to the login page.
 
 SEQUENCE DIAGRAM
-![SEQUENCE DIAGRAM ]
-(https://svg.template.creately.com/jcvujmdc2)
+![WhatsApp Image 2023-07-18 at 16 20 41](https://github.com/tuk-seed/seed-fe-client-web/assets/139465352/94102a1e-bb24-433d-b955-5a5df0f7e0d4)
+![WhatsApp Image 2023-07-18 at 16 20 41](https://github.com/tuk-seed/seed-fe-client-web/assets/139465352/559884f5-b165-49ef-9be1-3df529f5d0fe)
+![SEQUENCE DIAGRAM ]("C:\Users\user\Downloads\WhatsApp Image 2023-07-18 at 16.20.41.jpeg")
