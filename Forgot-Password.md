@@ -7,6 +7,7 @@ This documentation provides an overview and explanation of the "Forgot Password"
  FEATURES
 
 1.Email Validation: The page validates the entered email address to ensure it is in the correct format before proceeding with the password reset process. This helps prevent errors and ensures that the user provides a valid email address.
+
 2.Step-by-Step Process: The page guides the user through a step-by-step process. Initially, the user is prompted to enter their email address. Once the email is validated, they are then prompted to enter the verification code and set a new password. This step-by-step approach provides clarity and ensures a smooth user experience
 3.Password Confirmation: The page includes a password confirmation field to ensure that the user enters the correct password. This helps prevent errors and provides confidence that the user has set their desired password correctly.
 4.Success Message: After successfully updating the password, the page displays a success message to inform the user that the password has been updated. This confirmation message reassures the user and provides a positive feedback.
