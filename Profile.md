@@ -1,3 +1,5 @@
+SCII/00618/2020
+This document was documented by Rennison Kangethe (SCII/00618/2020)
 **# 1. My Profile Introduction**
 My Profile is a web application that allows users to create and manage their personal profile. It provides various features to customize profile information, such as setting a profile picture, editing the name and email, changing the password, and saving the changes. Users can also log out from their account when needed.
 **# 2. Features**
@@ -41,74 +43,4 @@ The program flow of the My Profile web application is as follows:
 11.	If the user logs out, the session is terminated, and the user is redirected to the logout page or login screen.
 **# 4. Sequence Diagram**
 Here's a simplified sequence diagram illustrating the interactions between the user and the My Profile web application:
-User                       Web Application                  Backend Server
-
-  |                                |                                |
-  |       Log in to account        |                                |
-  |------------------------------>|                                |
-  |                                |    Fetch profile information    |
-  |                                |------------------------------->|
-  |                                |                                |
-  |         Display profile        |                                |
-  |<-------------------------------|                                |
-  |                                |                                |
-  |   Modify profile picture       |                                |
-  |--------------------------------|                                |
-  |                                |   Upload/Select picture dialog  |
-  |                                |<-------------------------------|
-  |                                |                                |
-  |      Save profile picture      |                                |
-  |--------------------------------|                                |
-  |                                |        Update profile picture   |
-  |                                |------------------------------->|
-  |                                |                                |
-  |       Edit name                |                                |
-  |--------------------------------|                                |
-  |                                |          Enter edit mode        |
-  |                                |------------------------------->|
-  |                                |                                |
-  |   Modify name                   |                                |
-  |--------------------------------|                                |
-  |                                |          Save name changes      |
-  |                                |------------------------------->|
-  |                                |                                |
-  |   Edit email                   |                                |
-  |--------------------------------|                                |
-  |                                |          Enter edit mode        |
-  |                                |------------------------------->|
-  |                                |                                |
-  |   Modify email                  |                                |
-  |--------------------------------|                                |
-  |                                |         Save email changes      |
-  |                                |------------------------------->|
-  |                                |                                |
-  |   Change password              |                                |
-  |--------------------------------|                                |
-  |                                |     Enter current password      |
-  |                                |------------------------------->|
-  |                                |                                |
-  |   Specify new password          |                                |
-  |--------------------------------|                                |
-  |                                |         Confirm password        |
-  |                                |------------------------------->|
-  |                                |                                |
-  |   Save new password             |                                |
-  |--------------------------------|                                |
-  |                                |      Update password in backend |
-  |                                |------------------------------->|
-  |                                |                                |
-  |   Save profile changes          |                                |
-  |--------------------------------|                                |
-  |                                |     Update profile in backend   |
-  |                                |------------------------------->|
-  |                                |                                |
-  |     Log out                     |                                |
-  |--------------------------------|                                |
-  |                                |        Terminate session        |
-  |                                |------------------------------->|
-  |                                |                                |
-  |    Redirect to logout page      |                                |
-  |<-------------------------------|                                |
-  |                                |                                |
-
 
