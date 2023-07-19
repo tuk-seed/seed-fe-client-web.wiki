@@ -1,34 +1,34 @@
-SCII/00618/2020
+## SCII/00618/2020
 This document was documented by Rennison Kangethe (SCII/00618/2020)
-**# 1. My Profile Introduction**
+## 1. My Profile Introduction
 My Profile is a web application that allows users to create and manage their personal profile. It provides various features to customize profile information, such as setting a profile picture, editing the name and email, changing the password, and saving the changes. Users can also log out from their account when needed.
-**# 2. Features**
+## 2. Features
 The My Profile web application offers the following features:
-_**Profile Picture:**_
-Set or change the profile picture.
-Display the current profile picture.
-Upload/select a new picture from the device.
-Save the selected picture as the new profile picture.
-_**Edit Name:**_
+### Profile Picture:
+* Set or change the profile picture.
+* Display the current profile picture.
+* Upload/select a new picture from the device.
+* Save the selected picture as the new profile picture.
+### Edit Name:
 * View the current name.
 * Enter edit mode for the name.
 * Modify the name in an input field.
 * Save the changes to the name.
-_**Edit Email:**_
+### Edit Email:
 * View the current email address.
 * Enter edit mode for the email.
 * Update the email address in an input field.
 * Save the changes to the email.
-_**Change Password:**_
+### Change Password:
 * Enter the current password for verification.
 * Specify a new password.
 * Confirm the new password.
 * Save the updated password.
-_**Save Changes:**_
+### Save Changes:
 * Save all modifications made to the profile (picture, name, email, and password).
-_**Logout:**_
+### Logout:
 * Terminate the current session and log out from the account.
-**# 3. Program Flow**
+## 3. Program Flow
 The program flow of the My Profile web application is as follows:
 1.	User visits the My Profile webpage and logs in to their account.
 2.	The profile information (picture, name, email, and password) is fetched and displayed.
@@ -41,6 +41,3 @@ The program flow of the My Profile web application is as follows:
 9.	Log out from the account.
 10.	If the user saves the changes, the modified profile information is updated and saved in the backend.
 11.	If the user logs out, the session is terminated, and the user is redirected to the logout page or login screen.
-**# 4. Sequence Diagram**
-Here's a simplified sequence diagram illustrating the interactions between the user and the My Profile web application:
-
