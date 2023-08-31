@@ -1,6 +1,4 @@
 
-![ip80lms03](https://github.com/tuk-seed/seed-fe-client-web/assets/105271321/740f5175-c6c7-48ac-8199-dfef84ea536b)
-
 
 SCII/00618/2020
 This document was documented by Rennison Kangethe (SCII/00618/2020)
@@ -45,5 +43,5 @@ The program flow of the My Profile web application is as follows:
 9.	Log out from the account.
 10.	If the user saves the changes, the modified profile information is updated and saved in the backend.
 11.	If the user logs out, the session is terminated, and the user is redirected to the logout page or login screen.
-Sequence Diagram.
+## Sequence Diagram.
 ![ip80lms03](https://github.com/tuk-seed/seed-fe-client-web/assets/105271321/740f5175-c6c7-48ac-8199-dfef84ea536b)
