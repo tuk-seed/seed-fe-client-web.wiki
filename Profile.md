@@ -41,3 +41,4 @@ The program flow of the My Profile web application is as follows:
 9.	Log out from the account.
 10.	If the user saves the changes, the modified profile information is updated and saved in the backend.
 11.	If the user logs out, the session is terminated, and the user is redirected to the logout page or login screen.
+![sequence diagram](https://www.google.com/imgres?imgurl=https%3A%2F%2Fsvg.template.creately.com%2Fip80lms03&tbnid=sDPabFvs5dHVYM&vet=12ahUKEwi-k-3Fv4aBAxWMvicCHbQKCm8QMygAegQIARBP..i&imgrefurl=https%3A%2F%2Fcreately.com%2Fdiagram%2Fexample%2Fip80lms03%2Fedit-profile-sequence-diagram-classic&docid=r40t4ED3ExDQiM&w=960&h=980&q=sequence%20diagram%20of%20update%20profile&ved=2ahUKEwi-k-3Fv4aBAxWMvicCHbQKCm8QMygAegQIARBP)
