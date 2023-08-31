@@ -19,18 +19,9 @@ Email: hadijasuleiman@students.tukenya.ac.ke
 
 **Sequence Diagram:**
 
-```plaintext
-User Browser            Server
-      |                      |
-      |----(1) Request------>|
-      |                      |
-      |<---(2) HTML Document-|
-      |                      |
-      |----(6) Request------>|
-      |                      |
-      |<---(7) Content-------|
-      |                      |
-```
+![About Us Page Sequence Diagram](https://github.com/tuk-seed/seed-fe-client-web/assets/139464804/d47ab447-c289-4c07-8c29-eb5acafcd567)
+
+
 
 Explanation:
 1. The user's browser sends an HTTP request to the server for the "About Us" page.
