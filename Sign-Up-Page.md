@@ -1,5 +1,8 @@
  SIGN UP PAGE DOCUMENTATION
 
+Esther Akoth
+SCII/00646/2020
+
 DESCRIPTION
 
 This documentation provides an overview and explanation of the "Sign Up" page. The page allows new users to create an account by providing their name, email, mobile number, and password. It also offers options for users who already have an account to sign in. Additionally, there is a checkbox for accepting the terms and conditions during the registration process.
