@@ -39,4 +39,4 @@ PROGRAM FLOW
 
 SEQUENCE DIAGRAM
 
-![Sign Up Sequence Diagram]("C:\Users\user\Downloads\download (1).png")
+![S](https://i.stack.imgur.com/eI9Vm.png)
