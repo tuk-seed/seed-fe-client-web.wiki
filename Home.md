@@ -59,6 +59,12 @@ The front-end interaction flows should enable users to seamlessly create and vie
    - User clicks on a specific transaction to view detailed information in a modal.
    - User can perform additional actions related to the transaction, such as editing or deleting.
 
+
+##Sequence diagram
+
+![Sequence diagram drawio (1)](https://github.com/tuk-seed/seed-fe-client-web/assets/93897219/c10e19ca-c326-4aff-bf22-83bdb6ce589b)
+
+
 ## Implementation
 ### Implementation
 
