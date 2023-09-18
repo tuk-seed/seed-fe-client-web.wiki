@@ -1,5 +1,5 @@
-# Reg NO: 03926P/2020 NAME:DOMINIC BIYOGO EMAIL:dominicbiyogo@student.tukenya.ac.ke
-#  HOME PAGE DOCUMENTATION BY DOMINIC BIYOGO
+# Reg NO: 03926P/2020 NAME:Dominic Biyogo email:dominicbiyogo@student.tukenya.ac.ke
+#  HOME PAGE DOCUMENTATION 
 ## PROGRAM FLOW
 
 
