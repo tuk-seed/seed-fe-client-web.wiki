@@ -5,47 +5,113 @@
 **email:6milkawanjiru@gmail.com**
 
 
-Client                    Service Portal
-
-  |                             |
-  |     Request Login Page      |
-  |---------------------------> |
-  |                             |
-  |     Render Login Page       |
-  | <---------------------------|
-  |                             |
-  |      Submit Credentials     |
-  |---------------------------> |
-  |                             |
-  |   Verify Credentials        |
-  |---------------------------> |
-  |                             |
-  |    Authentication Result    |
-  | <---------------------------|
-  |                             |
-  |   Render Dashboard Page     |
-  | <---------------------------|
-  |                             |
-  |      Interact with Portal   |
-  |---------------------------> |
-  |                             |
-  |      Perform Actions        |
-  |---------------------------> |
-  |                             |
-  |    Process Action Requests  |
-  |---------------------------> |
-  |                             |
-  |    Return Action Results    |
-  | <---------------------------|
-  |                             |
-  |      Log Out                |
-  |---------------------------> |
-  |                             |
-  |      Render Logout Page     |
-  | <---------------------------|
-  |                             |
 
 
+
+  Client          Front-End Web      Service Portal
+    |                    |                   |
+    |  Request Service   |                   |
+    |------------------->|                   |
+    |                    |                   |
+    |  Retrieve Info     |                   |
+    |<-------------------|                   |
+    |                    |                   |
+    | Display Info       |                   |
+    |------------------->|                   |
+    |                    |                   |
+    | Request Form       |                   |
+    |------------------->|                   |
+    |                    |                   |
+    | Retrieve Form      |                   |
+    |<-------------------|                   |
+    |                    |                   |
+    | Display Form       |                   |
+    |------------------->|                   |
+    |                    |                   |
+    | Submit Data        |                   |
+    |------------------->|                   |
+    |                    |                   |
+    |                    |  Process Data     |
+    |                    |------------------>|
+    |                    |                   |
+    |                    |   Validate Data   |
+    |                    |------------------>|
+    |                    |                   |
+    |                    |  Perform Actions  |
+    |                    |------------------>|
+    |                    |                   |
+    |                    | Return Results   |
+    |                    |<------------------|
+    | Display Results    |                   |
+    |------------------->|                   |
+    |                    |                   |
+    | Update Status      |                   |
+    |------------------->|                   |
+    |                    |                   |
+    | Request Additional |                   |
+    | Service            |                   |
+    |------------------->|                   |
+    |                    |                   |
+    | Retrieve Add. Svc   |                   |
+    |<-------------------|                   |
+    |                    |                   |
+    | Display Add. Svc    |                   |
+    |------------------->|                   |
+    |                    |                   |
+    | Submit Add. Svc     |                   |
+    |------------------->|                   |
+    |                    |                   |
+    |                    | Process Add data  |
+    |                    |------------------>|
+    |                    |                   |
+    |                    | Validate Add data |
+    |                    |------------------>|
+    |                    |                   |
+    |                    | Perform Actions  |
+    |                    |------------------>|
+    |                    |                   |
+    |                    | Return Results   |
+    |                    |<------------------|
+    | Display Add. Svc    |                   |
+    |------------------->|                   |
+    |                    |                   |
+    | Update Status      |                   |
+    |------------------->|                   |
+    |                    |                   |
+    | Complete Service    |                   |
+    |------------------->|                   |
+    |                    |                   |
+    | Display Completion  |                   |
+    |------------------->|                   |
+    
+use case diagram
+ +------------------+         +------------------------+
+ |      Client      |         |    Service Portal     |
+ +------------------+         +------------------------+
+        |                             |
+        |         <<include>>         |
+        +-----------------------------+
+        |                             |
+        v                             v
+ +------------------+         +------------------------+
+ | Request Service  |         |  Process Service       |
+ +------------------+         |   - Validate Data      |
+        |                             | - Perform Actions    |
+        v                             v
+ +------------------+         +------------------------+
+ | Submit Form Data |         | Return Service Results |
+ +------------------+         +------------------------+
+        |                             |
+        v                             |
+ +------------------+                |
+ | Request Additional|               |
+ |     Service      |               |
+ +------------------+                |
+        |                             |
+        v                             |
+ +------------------+                |
+ | Complete Service |                |
+ +------------------+                |
 
 
 
