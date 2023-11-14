@@ -1,8 +1,8 @@
-**SCII/0615/2020**
+SCII/0615/2020
    
-**MILKA MUCHIRI**
+MILKA MUCHIRI
 
-**email:6milkawanjiru@gmail.com**
+email:6milkawanjiru@gmail.com
 
 
 
@@ -72,7 +72,7 @@
     |                    |                   |
     |                    | Return Results   |
     |                    |<------------------|
-    | Display Add. Svc    |                   |
+    | Display ADD data   |                   |
     |------------------->|                   |
     |                    |                   |
     | Update Status      |                   |
@@ -84,34 +84,6 @@
     | Display Completion  |                   |
     |------------------->|                   |
     
-use case diagram
- +------------------+         +------------------------+
- |      Client      |         |    Service Portal     |
- +------------------+         +------------------------+
-        |                             |
-        |         <<include>>         |
-        +-----------------------------+
-        |                             |
-        v                             v
- +------------------+         +------------------------+
- | Request Service  |         |  Process Service       |
- +------------------+         |   - Validate Data      |
-        |                             | - Perform Actions    |
-        v                             v
- +------------------+         +------------------------+
- | Submit Form Data |         | Return Service Results |
- +------------------+         +------------------------+
-        |                             |
-        v                             |
- +------------------+                |
- | Request Additional|               |
- |     Service      |               |
- +------------------+                |
-        |                             |
-        v                             |
- +------------------+                |
- | Complete Service |                |
- +------------------+                |
 
 
 
