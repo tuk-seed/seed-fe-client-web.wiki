@@ -49,7 +49,6 @@ FLOWCHART
 
 USE CASE DIAGRAM
 
+![IMG_20231114_173639_2](https://github.com/tuk-seed/seed-fe-client-web/assets/139465352/4286970c-6fc8-4b08-aa50-f6ec88d212f8)
 
-
-![IMG_20231114_173639_2](https://github.com/tuk-seed/seed-fe-client-web/assets/139465352/2f5f4053-d958-4044-8310-b64bf63307a6)
 
