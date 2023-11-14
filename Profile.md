@@ -1,7 +1,7 @@
 
 
 SCII/00618/2020
-This document was documented by Rennison Kangethe (SCII/00618/2020) Email.mathengerennison015@gmail.com
+This document was documented by Rennison Kangethe (SCII/00618/2020) mathengerennison015@gmail.com
 ## 1. My Profile Introduction
 My Profile is a web application that allows users to create and manage their personal profile. It provides various features to customize profile information, such as setting a profile picture, editing the name and email, changing the password, and saving the changes. Users can also log out from their account when needed.
 ## 2. Features
