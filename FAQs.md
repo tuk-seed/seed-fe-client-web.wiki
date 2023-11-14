@@ -32,6 +32,11 @@ The following sequence diagram illustrates the interaction between the user and 
 
 ![Untitled](https://github.com/tuk-seed/seed-fe-client-web/assets/68754799/b3c8eec3-7136-4728-8273-49faddf5da63)
 
+## Usecase diagram
+
+![usease drawio](https://github.com/tuk-seed/seed-fe-client-web/assets/68754799/0936f3e4-f092-4770-873d-dbbcfe20b6ae)
+
+
 ## Conclusion
 
 The FAQ page is a primary resource where users may get answers to frequently asked topics. We hope to improve the user experience and reduce support requests by offering an easy UI, classified questions, and search capability.
