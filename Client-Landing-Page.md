@@ -31,6 +31,11 @@ Client log in landing page module is designed to enable clients fill out a lead 
 
 ![flowchart](https://github.com/tuk-seed/seed-fe-client-web/assets/105270705/6e3a7ce0-1e03-4760-9b39-f34cdee313dd)
 
+# Use Case Diagram
+![usecase](https://github.com/tuk-seed/seed-fe-client-web/assets/105270705/bd3416ef-aae6-4525-9ee2-f06523680901)
+
+
+
 
 
 
