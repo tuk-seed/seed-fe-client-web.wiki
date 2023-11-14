@@ -41,3 +41,14 @@ SEQUENCE DIAGRAM
 
 
 ![WhatsApp Image 2023-07-18 at 16 20 41](https://github.com/tuk-seed/seed-fe-client-web/assets/139465352/94102a1e-bb24-433d-b955-5a5df0f7e0d4)
+
+
+FLOWCHART 
+![IMG_20231114_172235_3](https://github.com/tuk-seed/seed-fe-client-web/assets/139465352/2a0a51a2-becb-4cd1-af47-f7374893872c)
+
+USE CASE DIAGRAM
+
+
+
+![IMG_20231114_173639_2](https://github.com/tuk-seed/seed-fe-client-web/assets/139465352/c001ac00-79f9-4f09-8afc-e0eb8c6ee306)
+
