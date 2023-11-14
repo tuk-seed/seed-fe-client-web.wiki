@@ -27,3 +27,10 @@ Frequently Asked Questions (FAQ):
 Conclusion: 
 
 In conclusion, the 'Recent Payment' module offers a convenient way to showcase the latest payment information in your web application. By following the instructions provided in this documentation, you can seamlessly integrate and customize the module according to your requirements.
+
+## FLOW CHART DIAGRAM
+![Image 1](https://github.com/tuk-seed/seed-fe-client-web/assets/105274131/007c3b9f-2757-45bd-85d9-84d5a6cc10f1)
+
+## SEQUENCE DIAGRAM
+
+![Image 2](https://github.com/tuk-seed/seed-fe-client-web/assets/105274131/8083193f-a820-4fd9-b981-c212adba330d)
