@@ -44,10 +44,16 @@ SEQUENCE DIAGRAM
 
 
 FLOWCHART 
+
+
+
 ![IMG_20231114_172235_3](https://github.com/tuk-seed/seed-fe-client-web/assets/139465352/140964e4-e395-4a78-8dd8-ec0efc92d07c)
 
 
 USE CASE DIAGRAM
+
+
+
 
 ![IMG_20231114_173639_2](https://github.com/tuk-seed/seed-fe-client-web/assets/139465352/4286970c-6fc8-4b08-aa50-f6ec88d212f8)
 
