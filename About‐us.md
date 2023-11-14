@@ -29,4 +29,9 @@ Explanation:
 6. If the user interacts with the page and clicks on a link, the browser sends another HTTP request to the server.
 7. The server processes the request and responds with the requested content.
 
+**Flowchart**
+
+
+![Flowchart](https://github.com/tuk-seed/seed-fe-client-web/assets/139464804/1a30801d-a977-4349-8a16-2645a3c9d881)
+
 
